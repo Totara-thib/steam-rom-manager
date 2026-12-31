@@ -12,8 +12,8 @@ jobs:
   track:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
-      - uses: fbuireu/github-star-tracker@v1
+      - uses: actions/checkout@v6.0.3
+      - uses: fbuireu/github-star-tracker@v1.28.14
         with:
           github-token: ${{ secrets.STAR_TRACKER_TOKEN }}
           include-charts: true
