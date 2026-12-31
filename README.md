@@ -218,6 +218,13 @@ flatpak install org.electronjs.Electron2.BaseApp/x86_64/stable
 
 Use `npx ncu` to list available dependency updates, and `npx ncu -u target [target]` to update, where `[target]` is either `patch`, `minor`, `latest`, `greatest`, or `newest`.
 
+The GitHub Actions the workflows use are locked in `.github/workflows/actions.lock`. After changing a `uses:` line, refresh it with the `actions-lock` extension of the [GitHub CLI](https://cli.github.com) and commit both together. GitHub refuses to run an action that is missing from the lockfile.
+
+```
+gh extension install github/gh-actions-lock
+gh actions-lock
+```
+
 ## Related Projects
 
 Some other projects in the emulation-adjacent space we think you might be interested in!
